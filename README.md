@@ -5,7 +5,13 @@
 [![Status](https://img.shields.io/badge/status-research%20prototype-173b57)](#current-status)
 [![Download Voopa](https://img.shields.io/badge/Voopa-download%20the%20app-ff6a2a)](https://www.voopa.app/)
 
-**A computational framework for predictive discovery and latent behavioral dynamics.**
+**VOOPA research on intelligence orchestration, behavioral dynamics, and scientific discovery.**
+
+## Goldbach Lab
+
+Goldbach Lab applies World Engine research methods to mathematical discovery, starting with the binary Goldbach problem. VOOPA uses the World Engine to organize investigation across reasoning perspectives and Signal Labs to evaluate what to investigate next. The strong Goldbach conjecture remains open.
+
+[Goldbach Lab repository](https://github.com/Voopa-Corp/goldbach-lab) · [Goldbach Lab website](https://goldbach.voopacorp.com/)
 
 ## Latest research note
 
